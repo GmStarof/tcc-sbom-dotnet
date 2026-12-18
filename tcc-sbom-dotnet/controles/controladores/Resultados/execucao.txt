@@ -1,0 +1,2 @@
+ApiControle.ComChamadaController.Ler: Alcançável | ApiControle.ComChamadaController.Ler -> [callvirt] ApiControle.Normalizador.Formatar -> [call] BibliotecaControle.Texto.Padronizar
+ApiControle.SemChamadaController.Ler: Não alcançado no escopo | Nenhum caminho de chamadas diretas a partir desta ação, nos dois assemblies de controle.

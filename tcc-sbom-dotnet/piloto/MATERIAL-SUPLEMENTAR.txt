@@ -1,0 +1,6 @@
+O README.md instrui a reprodução do piloto.
+
+evidencia-linux: CSV original, cinco inventários e saída da execução funcional com delegate.
+evidencia-windows: CSV original da rodada Windows.
+
+A Tabela 1 do artigo usa as classificações dos dois CSVs. Os tempos não foram usados como benchmark. O único alerta é simulado.

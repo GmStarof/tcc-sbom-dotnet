@@ -1,0 +1,1 @@
+Execução de 13/12/2026, Windows, SDK .NET 9.0.306, com framework-alvo net8.0. Este diretório contém o CSV original recebido. A verificação byte a byte dos cinco inventários foi realizada somente na rodada de referência em Linux.

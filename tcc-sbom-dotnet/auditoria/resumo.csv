@@ -1,0 +1,4 @@
+﻿repositorio;commit;projeto;tfm;pacotes_resolvidos;associacoes_diretas;associacoes_transitivas;associacoes_distintas;pacotes_sinalizados;avisos_distintos;alcancabilidade
+TaskFlow;291807fba5efd5bfdf65a21b9732d541c858c20f;src/TaskFlow.HttpApi.Host/TaskFlow.HttpApi.Host.csproj;net8.0;325;0;41;41;11;40;não avaliada
+Target.TestePratico;00fb0cfff73fa42664ebfc0b655551af468244b2;Target.API/Target.API.csproj;net6.0;128;1;3;4;4;4;não avaliada
+eShopOnWeb;4da8212117e87d808d4bbc7da6286fd2147ce606;src/Web/Web.csproj;net8.0;221;3;12;15;10;13;não avaliada

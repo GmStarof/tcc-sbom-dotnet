@@ -1,0 +1,7 @@
+verbo;declaracoes;regra_so_get;regra_multiverbo
+DELETE;1;0;1
+GET;1;1;1
+HEAD;1;0;1
+POST;1;0;1
+PUT;1;0;1
+TOTAL;5;1;5

@@ -1,0 +1,6 @@
+arquivo;nome_assembly;referencias_diretas_a_anglesharp;versoes_referenciadas
+Target.API.dll;Target.API;0;
+Target.Service.dll;Target.Service;0;
+Target.Repository.dll;Target.Repository;0;
+Target.Domain.dll;Target.Domain;0;
+AngleSharp.dll;AngleSharp;0;

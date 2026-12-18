@@ -1,0 +1,5 @@
+Linux x86_64
+8.0.428
+Instância: Completo:   exemplo  
+Interface padrão: Completo:   exemplo  
+Interface alternativa: Resumo:   exemplo  

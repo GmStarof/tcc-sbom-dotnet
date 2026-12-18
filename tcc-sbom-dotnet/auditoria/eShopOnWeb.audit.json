@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "parameters": "--vulnerable --include-transitive",
+  "sources": [
+    "https://api.nuget.org/v3/index.json"
+  ],
+  "projects": [
+    {
+      "path": "eShopOnWeb/src/Web/Web.csproj",
+      "frameworks": [
+        {
+          "framework": "net8.0",
+          "topLevelPackages": [
+            {
+              "id": "Azure.Identity",
+              "requestedVersion": "1.10.4",
+              "resolvedVersion": "1.10.4",
+              "vulnerabilities": [
+                {
+                  "severity": "Moderate",
+                  "advisoryurl": "https://github.com/advisories/GHSA-m5vv-6r4h-3vj9"
+                },
+                {
+                  "severity": "Moderate",
+                  "advisoryurl": "https://github.com/advisories/GHSA-wvxc-855f-jvrv"
+                }
+              ]
+            },
+            {
+              "id": "Microsoft.AspNetCore.Components.WebAssembly.Server",
+              "requestedVersion": "$(AspNetVersion)",
+              "resolvedVersion": "8.0.2",
+              "vulnerabilities": [
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-qjpx-jqm5-h2c4"
+                }
+              ]
+            }
+          ],
+          "transitivePackages": [
+            {
+              "id": "AutoMapper",
+              "resolvedVersion": "12.0.1",
+              "vulnerabilities": [
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-rvv3-g6hj-g44x"
+                },
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-gpwp-5797-mjff"
+                },
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-6vhm-j9h7-f9gh"
+                }
+              ]
+            },
+            {
+              "id": "Microsoft.Extensions.Caching.Memory",
+              "resolvedVersion": "8.0.0",
+              "vulnerabilities": [
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-qj66-m88j-hmgj"
+                }
+              ]
+            },
+            {
+              "id": "Microsoft.Identity.Client",
+              "resolvedVersion": "4.56.0",
+              "vulnerabilities": [
+                {
+                  "severity": "Low",
+                  "advisoryurl": "https://github.com/advisories/GHSA-x674-v45j-fwxw"
+                },
+                {
+                  "severity": "Moderate",
+                  "advisoryurl": "https://github.com/advisories/GHSA-m5vv-6r4h-3vj9"
+                }
+              ]
+            },
+            {
+              "id": "NuGet.Common",
+              "resolvedVersion": "6.3.1",
+              "vulnerabilities": [
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-6qmf-mmc7-6c2p"
+                }
+              ]
+            },
+            {
+              "id": "NuGet.Packaging",
+              "resolvedVersion": "6.3.1",
+              "vulnerabilities": [
+                {
+                  "severity": "Critical",
+                  "advisoryurl": "https://github.com/advisories/GHSA-68w7-72jg-6qpp"
+                }
+              ]
+            },
+            {
+              "id": "NuGet.Protocol",
+              "resolvedVersion": "6.3.1",
+              "vulnerabilities": [
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-6qmf-mmc7-6c2p"
+                }
+              ]
+            },
+            {
+              "id": "System.Formats.Asn1",
+              "resolvedVersion": "5.0.0",
+              "vulnerabilities": [
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-447r-wph3-92pm"
+                }
+              ]
+            },
+            {
+              "id": "System.Text.Json",
+              "resolvedVersion": "8.0.3",
+              "vulnerabilities": [
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-hh2w-p6rv-4g7w"
+                },
+                {
+                  "severity": "High",
+                  "advisoryurl": "https://github.com/advisories/GHSA-8g4q-xg66-9fp4"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

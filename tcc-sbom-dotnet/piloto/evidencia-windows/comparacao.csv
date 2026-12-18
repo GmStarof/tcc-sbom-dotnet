@@ -1,0 +1,6 @@
+﻿cenario;alerta;pacote;versao;analise_por_pacote;analise_por_alcancabilidade;esperado;conferiu;tempo_sbom_ms;tempo_analise_ms;evidencia
+ComChamada;SIM-TCC-001;PilotoTcc.Texto;1.0.0;Sinalizado;Alcançável;Alcançável;Sim;16.017;365.968;"Program.<Main>$ -> Program.<<Main>$>g__Executar|0_0 -> PilotoTcc.Texto.Padronizar"
+SemChamada;SIM-TCC-001;PilotoTcc.Texto;1.0.0;Sinalizado;Não alcançado;Não alcançado;Sim;0.775;280.581;"Nenhum caminho de chamadas diretas nos dois binários controlados."
+ChamadaEncadeada;SIM-TCC-001;PilotoTcc.Texto;1.0.0;Sinalizado;Alcançável;Alcançável;Sim;0.667;336.324;"Program.<Main>$ -> Program.<<Main>$>g__Encadear|0_0 -> Program.<<Main>$>g__PassoIntermediario|0_1 -> PilotoTcc.Texto.Padronizar"
+MetodoNaoInvocado;SIM-TCC-001;PilotoTcc.Texto;1.0.0;Sinalizado;Não alcançado;Não alcançado;Sim;0.555;278.676;"Nenhum caminho de chamadas diretas nos dois binários controlados."
+ChamadaPorDelegate;SIM-TCC-001;PilotoTcc.Texto;1.0.0;Sinalizado;Inconclusivo;Inconclusivo;Sim;0.539;325.954;"Foi encontrada uma chamada que o piloto não resolve."

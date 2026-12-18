@@ -1,0 +1,3 @@
+﻿ponto_de_entrada;esperado;observado;conferiu;evidencia
+ApiControle.ComChamadaController.Ler;Alcançável;Alcançável;Sim;"ApiControle.ComChamadaController.Ler -> [callvirt] ApiControle.Normalizador.Formatar -> [call] BibliotecaControle.Texto.Padronizar"
+ApiControle.SemChamadaController.Ler;Não alcançado no escopo;Não alcançado no escopo;Sim;"Nenhum caminho de chamadas diretas a partir desta ação, nos dois assemblies de controle."

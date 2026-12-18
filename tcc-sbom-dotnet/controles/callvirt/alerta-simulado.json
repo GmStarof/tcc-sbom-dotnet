@@ -1,0 +1,7 @@
+{
+  "id": "SIM-TCC-001",
+  "package": "PilotoTcc.Texto",
+  "version": "1.0.0",
+  "assembly": "Biblioteca",
+  "method": "PilotoTcc.Texto.Padronizar"
+}

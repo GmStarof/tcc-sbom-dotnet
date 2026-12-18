@@ -1,0 +1,1 @@
+Execução de referência: 13/12/2026, Linux x86_64, .NET SDK 8.0.428. Uma rodada por configuração. A pasta resultados criada no seu computador é separada desta evidência.

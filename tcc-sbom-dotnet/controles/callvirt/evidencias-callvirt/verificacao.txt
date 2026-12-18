@@ -1,0 +1,4 @@
+original {'Alcançável': 2, 'Não alcançado': 2, 'Inconclusivo': 3}
+ajustada {'Alcançável': 3, 'Não alcançado': 2, 'Inconclusivo': 2}
+14 SBOMs byte a byte iguais | SHA-256: 87fefb420ad2caaa8e30d9ff4431b61fc4a007c3c864f46d43c34708a1892a25
+Verificação concluída: 7 cenários por política, 5 regressões preservadas.

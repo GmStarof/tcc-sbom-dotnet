@@ -1,0 +1,8 @@
+﻿cenario;alerta;pacote;versao;analise_por_pacote;analise_por_alcancabilidade;esperado;conferiu;tempo_sbom_ms;tempo_analise_ms;evidencia
+ComChamada;SIM-TCC-001;PilotoTcc.Texto;1.0.0;Sinalizado;Alcançável;Alcançável;Sim;17.500;36.478;"Program.<Main>$ -> [call] Program.<<Main>$>g__Executar|0_0 -> [call] PilotoTcc.Texto.Padronizar"
+SemChamada;SIM-TCC-001;PilotoTcc.Texto;1.0.0;Sinalizado;Não alcançado;Não alcançado;Sim;0.857;0.407;"Nenhum caminho de chamadas diretas nos dois binários controlados."
+ChamadaEncadeada;SIM-TCC-001;PilotoTcc.Texto;1.0.0;Sinalizado;Alcançável;Alcançável;Sim;0.561;0.626;"Program.<Main>$ -> [call] Program.<<Main>$>g__Encadear|0_0 -> [call] Program.<<Main>$>g__PassoIntermediario|0_1 -> [call] PilotoTcc.Texto.Padronizar"
+MetodoNaoInvocado;SIM-TCC-001;PilotoTcc.Texto;1.0.0;Sinalizado;Não alcançado;Não alcançado;Sim;0.567;0.502;"Nenhum caminho de chamadas diretas nos dois binários controlados."
+ChamadaPorDelegate;SIM-TCC-001;PilotoTcc.Texto;1.0.0;Sinalizado;Inconclusivo;Inconclusivo;Sim;0.448;0.686;"ldftn não resolvida: PilotoTcc.Texto.Padronizar"
+CallvirtInstancia;SIM-TCC-001;PilotoTcc.Texto;1.0.0;Sinalizado;Inconclusivo;Inconclusivo;Sim;0.417;0.440;"callvirt não resolvida: ChamadorInstancia.Executar"
+CallvirtInterface;SIM-TCC-001;PilotoTcc.Texto;1.0.0;Sinalizado;Inconclusivo;Inconclusivo;Sim;0.334;0.476;"callvirt não resolvida: IChamador.Executar"

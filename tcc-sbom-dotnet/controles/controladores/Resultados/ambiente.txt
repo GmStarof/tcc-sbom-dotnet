@@ -1,0 +1,3 @@
+Linux x86_64
+8.0.428
+Configuração: Release | framework-alvo: net8.0
